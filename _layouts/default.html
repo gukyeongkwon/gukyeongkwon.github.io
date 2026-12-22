@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: " en " }}">
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
 
 {%- include head.html -%}
 
@@ -12,8 +12,6 @@
 
       {%- include about.html -%}
 
-      <!-- {%- include about.html -%} -->
-
       {%- if site.data.experience.size > 0 -%}
         {%- include experience.html -%}
       {%- endif -%}
@@ -21,14 +19,16 @@
       {%- if site.data.projects.size > 0 -%}
         {%- include projects.html -%}
       {%- endif -%}
-      
-      <!-- {%- if site.data.education.size > 0 -%}
-        {%- include education.html -%}
-      {%- endif -%} -->
 
-      <!-- {%- if site.more_content -%}
+      {%- comment -%}
+      {%- if site.data.education.size > 0 -%}
+        {%- include education.html -%}
+      {%- endif -%}
+
+      {%- if site.more_content -%}
         {%- include more.html -%}
-      {%- endif -%} -->
+      {%- endif -%}
+      {%- endcomment -%}
 
     </div>
   </main>

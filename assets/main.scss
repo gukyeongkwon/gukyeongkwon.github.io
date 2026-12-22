@@ -25,9 +25,22 @@ div.col-xs-12.col-sm-4.col-md-5.no-print{
     text-align: center;
     margin: 0 auto;
     margin-bottom: 20px;
+
+    img {
+        width: 300px;
+        max-width: 100%;
+        height: auto;
+    }
 }
 
-div.row.clearfix{
-    display: flex;
-    align-items: center;
+@media (min-width: 768px) {
+    div.row.clearfix {
+        display: flex;
+        align-items: center;
+
+        &::before,
+        &::after {
+            display: none;
+        }
+    }
 }
