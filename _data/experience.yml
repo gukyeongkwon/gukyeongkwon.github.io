@@ -1,9 +1,16 @@
 # Experience template
 
 - layout: left-exp
+  company: Waymo AI Foundations
+  job_title: Staff Research Scientist
+  dates: December 2026 - Present
+  description: | # this will include new lines to allow paragraphs
+    - Solving physical AI challenges for autonomous vehicles.
+
+- layout: left-exp
   company: Amazon AGI
   job_title: Senior Applied Scientist
-  dates: October 2023 - Present
+  dates: October 2023 - December 2026
   description: | # this will include new lines to allow paragraphs
     - Led vision encoder training and **data mixture optimization** for **Amazon Nova** (multimodal understanding) and **Amazon Nova Multimodal Embeddings** (universal retrieval across image, text, document, video, and audio).
     - Designed a **multi-stage vision encoder training curriculum** — compute-efficient contrastive learning in early stages, followed by end-to-end training with the LLM — achieving equivalent performance at **25% of the compute budget**.

@@ -1,46 +1,55 @@
 # Project template
 - layout: left-proj
   pub-img: images/eccv2026.png
-  citation: 'J. Byun, **G. Kwon**, H. Hsu, M. Karumuri, Z. Zhang, H. Yang, and D. Modolo, “Multi-modal Knowledge Preserving Adapter for Embedding Backward Compatibility,” *European Conference on Computer Vision (ECCV)*, 2026.'
+  alt: "MKP-Adapter (ECCV 2026)"
+  citation: 'J. Byun, **G. Kwon**, H. Hsu, M. Karumuri, Z. Zhang, H. Yang, and D. Modolo, "Multi-modal Knowledge Preserving Adapter for Embedding Backward Compatibility," *European Conference on Computer Vision (ECCV)*, 2026.'
   links: |
+    [[arXiv]](https://arxiv.org/abs/2609.16875)
 - layout: left-proj
   pub-img: images/nova_mme_2025.png
+  alt: "Amazon Nova Multimodal Embeddings (2025)"
   citation: '**Amazon Artificial General Intelligence**, "Amazon Nova Multimodal Embeddings: Technical Report and Model Card," *Tech report*, 2025.'
   links: |
     [[Amazon Science]](https://www.amazon.science/publications/amazon-nova-multimodal-embeddings-technical-report-and-model-card)
 
 - layout: left-proj
   pub-img: images/nova2024.png
+  alt: "The Amazon Nova Family of Models (2024)"
   citation: '**Amazon Artificial General Intelligence**, "The Amazon Nova Family of Models: Technical Report and Model Card," *Tech report*, 2024.'
   links: |
     [[Amazon Science]](https://www.amazon.science/publications/the-amazon-nova-family-of-models-technical-report-and-model-card)
 
 - layout: left-proj
   pub-img: images/maskvlm.jpg
+  alt: "MaskVLM (ICLR 2023)"
   citation: '**G. Kwon**, Z. Cai, A. Ravichandran, E. Bas, R. Bhotika, and S. Soatto, "Masked Vision and Language Modeling for Multi-modal Representation Learning," *International Conference on Learning Representations (ICLR)*, 2023.'
   links: |
     [[arXiv]](https://arxiv.org/abs/2208.02131)
 
 - layout: left-proj
   pub-img: images/acl2023.png
+  alt: "Generate then Select (ACL Findings 2023)"
   citation: 'X. Fu, S. Zhang, **G. Kwon**, P. Perera, H. Zhu, Y. Zhang, A. Li, W. Wang, Z. Wang, V. Castelli, P. Ng, D. Roth, and B. Xiang, "Generate then Select: Open-ended Visual Question Answering Guided by World Knowledge," *The 61st Annual Meeting of the Association for Computational Linguistics (ACL) Findings*, 2023.'
   links: |
     [[arXiv]](https://arxiv.org/abs/2305.18842)
 
 - layout: left-proj
   pub-img: images/eccv2022.jpg
+  alt: "X-DETR (ECCV 2022)"
   citation: 'Z. Cai, **G. Kwon**, A. Ravichandran, E. Bas, Z. Tu, R. Bhotika, and S. Soatto, "X-DETR: A Versatile Architecture for Instance-wise Vision-Language Tasks," In *Proceedings of the European Conference on Computer Vision (ECCV)*, 2022.'
   links: |
     [[arXiv]](https://arxiv.org/abs/2204.05626) [[GitHub]](https://github.com/amazon-research/cross-modal-detr)
 
 - layout: left-proj
   pub-img: images/tip2022.png
+  alt: "Gating Model for Generalized Zero-shot Learning (IEEE TIP 2022)"
   citation: '**G. Kwon** and G. AlRegib, "A Gating Model for Bias Calibration in Generalized Zero-shot Learning," In *IEEE Transactions on Image Processing*, 2022.'
   links: |
     [[arXiv]](https://arxiv.org/abs/2203.04195) [[GitHub]](https://github.com/gukyeongkwon/gating-ae)
 
 - layout: left-proj
   pub-img: images/eccv2020.jpg
+  alt: "GradCon (ECCV 2020)"
   citation: '**G. Kwon**, M. Prabhushankar, D. Temel, and G. AlRegib, "Backpropagated Gradient Representations for Anomaly Detection," In *Proceedings of the European Conference on Computer Vision (ECCV)*, 2020.'
   links: |
     [[arXiv]](https://arxiv.org/abs/2007.09507) [[GitHub]](https://github.com/gukyeongkwon/gradcon-anomaly) [[Short Video]](https://www.youtube.com/watch?v=23GJJrQQNfQ&feature=youtu.be) [[Slides]](slides/gukyeong_eccv2020_slides.pdf)
@@ -59,9 +68,10 @@
 
 - layout: left-proj
   pub-img: images/icip2019.jpg
+  alt: "Distorted Representation Space Characterization (IEEE ICIP 2019)"
   citation: '**G. Kwon\***, M. Prabhushankar\*, D. Temel, and G. AlRegib, "Distorted Representation Space Characterization Through Backpropagated Gradients," *2019 IEEE International Conference on Image Processing (ICIP)*, Taipei, Taiwan, 2019, pp. 2651-2655. (\* &#58; equal contribution, ***Best Paper Award (top 0.1%)***)'
   links: |
-    [[arXiv]](https://arxiv.org/abs/1908.09998) [[GitHub]](https://github.com/gukyeongkwon/distorted-representation-characterization) [[Poster]](slides/gukyeong_icip2019_poster.pdf)
+    [[arXiv]](https://arxiv.org/abs/1908.09998) [[GitHub]](https://github.com/gukyeongkwon/distorted-representation-characterization) [[Poster]](slides/gukyeong_icip2019_poster.pdf) [[Award]](images/icip2019_gukyeong_award.jpg)
 
 # - layout: left-proj
 #   pub-img: images/icip2018.png
