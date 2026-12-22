@@ -1,3 +1,72 @@
+# Gukyeong Kwon — Personal Website
+
+Source for [gukyeongkwon.github.io](https://gukyeongkwon.github.io), built with Jekyll and `modern-resume-theme`.
+
+## Key Content Files
+
+- `_config.yml` — header/bio, social links, CV link (`resume/`), and News list
+- `_data/experience.yml` — work experience
+- `_data/projects.yml` — selected publications (images in `images/`, slides/posters in `slides/`)
+
+## Local Development Setup (`rbenv` + Bundler)
+
+This repo uses Ruby `~> 3.4.1` (see `modern-resume-theme.gemspec`) and Bundler `2.6.9` (see `Gemfile.lock`), with gems isolated per repo in `vendor/bundle`.
+
+### 1. Install `rbenv`, `ruby-build`, and build dependencies (Debian/Ubuntu)
+
+```bash
+sudo apt-get update && sudo apt-get install -y \
+  rbenv ruby-build build-essential autoconf patch \
+  libssl-dev zlib1g-dev libyaml-dev libreadline-dev libffi-dev libgmp-dev
+```
+
+Enable `rbenv` in bash:
+
+```bash
+echo 'eval "$(rbenv init - --no-rehash bash)"' >> ~/.bashrc
+source ~/.bashrc
+```
+
+### 2. Install and pin Ruby `3.4.x`
+
+```bash
+rbenv install 3.4.10
+cd gukyeongkwon.github.io
+rbenv local 3.4.10
+```
+
+*(Optionally ignore `.ruby-version` locally via `echo .ruby-version >> .git/info/exclude`.)*
+
+### 3. Install Bundler and repo-local gems
+
+```bash
+gem install bundler -v 2.6.9   # optional: already included by default in Ruby 3.4.10
+bundle config set --local path vendor/bundle
+bundle install
+```
+
+### 4. Run the local server
+
+```bash
+bundle exec jekyll serve --livereload
+```
+
+Preview at `http://localhost:4000`.
+- Edits to `_data/*.yml`, `_includes/`, `_layouts/`, and `_sass/` rebuild automatically.
+- Edits to `_config.yml` require restarting `jekyll serve`.
+
+### Remote Dev (SSH Port Forwarding)
+
+When running Jekyll on a remote machine and previewing locally, forward both Jekyll (`4000`) and LiveReload (`35729`):
+
+```bash
+ssh -N -L 4000:localhost:4000 -L 35729:localhost:35729 <remote-host>
+```
+
+Then open `http://localhost:4000` in your local browser.
+
+---
+
 # modern-resume-theme [![Gem Version](https://badge.fury.io/rb/modern-resume-theme.svg)](https://badge.fury.io/rb/modern-resume-theme) [![Build Status](https://travis-ci.org/sproogen/modern-resume-theme.svg?branch=master)](https://travis-ci.org/sproogen/modern-resume-theme)
 
 *A modern simple static resume template and theme. Powered by Jekyll and GitHub pages.*
